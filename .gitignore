@@ -1,7 +1,19 @@
+# Environnement virtuel & Cache Python
 venv/
 __pycache__/
 *.pyc
+
+# Variables d'environnement & paramètres locaux sensibles
 .env
 local.py
+*/settings/local.py
+
+# Fichiers médias téléversés et statiques générés
+media/
 /media/
+static/
 /static/
+staticfiles/
+
+# Base de données locale de développement
+db.sqlite3
